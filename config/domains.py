@@ -1,0 +1,358 @@
+"""
+Domain Registry and Configuration for OmniRetain AI.
+Defines industry metadata, feature specifications, branding palettes,
+and declarative business prescriptive rules.
+"""
+
+from typing import Dict, Any, List
+
+DOMAINS: Dict[str, Dict[str, Any]] = {
+    "telecom": {
+        "id": "telecom",
+        "name": "Telecommunications",
+        "selector_label": "📡 Telecommunications",
+        "description": "Subscription & connectivity lifecycle monitoring (IBM Telco Cohort)",
+        "dataset_path": "data/telecom.csv",
+        "fallback_dataset_path": "datasets/WA_Fn-UseC_-Telco-Customer-Churn.csv",
+        "id_column": "customerID",
+        "target_column": "Churn",
+        "target_positive_value": "Yes",
+        "currency_symbol": "₹",
+        "revenue_column": "MonthlyCharges",
+        "tenure_column": "tenure",
+        "drop_columns": ["customerID"],
+        "numeric_features": [
+            "tenure",
+            "MonthlyCharges",
+            "TotalCharges"
+        ],
+        "categorical_features": [
+            "gender",
+            "SeniorCitizen",
+            "Partner",
+            "Dependents",
+            "PhoneService",
+            "MultipleLines",
+            "InternetService",
+            "OnlineSecurity",
+            "OnlineBackup",
+            "DeviceProtection",
+            "TechSupport",
+            "StreamingTV",
+            "StreamingMovies",
+            "Contract",
+            "PaperlessBilling",
+            "PaymentMethod"
+        ],
+        "theme": {
+            "name": "Cyan / Royal Indigo",
+            "primary": "#0284C7",
+            "primary_light": "#38BDF8",
+            "primary_hover": "#0EA5E9",
+            "surface": "#0F172A",
+            "surface_card": "#1E293B",
+            "surface_light": "#334155",
+            "border": "rgba(56, 189, 248, 0.2)",
+            "border_subtle": "rgba(255, 255, 255, 0.08)",
+            "badge_bg": "rgba(14, 165, 233, 0.15)",
+            "badge_text": "#38BDF8",
+            "accent_glow": "rgba(2, 132, 199, 0.35)",
+            "danger": "#EF4444",
+            "warning": "#F59E0B",
+            "safe": "#10B981",
+            "text_main": "#F8FAFC",
+            "text_muted": "#94A3B8",
+            "chart_palette": ["#0284C7", "#38BDF8", "#818CF8", "#0EA5E9", "#6366F1"],
+            "gauge_gradient": ["#10B981", "#38BDF8", "#0284C7", "#EF4444"],
+            "icon": "📡"
+        },
+        "prescriptive_rules": [
+            {
+                "trigger_feature": "Contract",
+                "op": "contains",
+                "val": "Month-to-month",
+                "title": "Annual Contract Migration Incentive",
+                "action": "Offer a 15% loyalty rebate on a 1-year or 2-year service agreement migration.",
+                "expected_impact": "-24% Churn Probability",
+                "department": "Retention Marketing",
+                "urgency": "High",
+                "counterfactual_feature": "Contract",
+                "counterfactual_target": "One year"
+            },
+            {
+                "trigger_feature": "TechSupport",
+                "op": "in",
+                "val": ["No", "0", "No internet service"],
+                "title": "VIP Technical Concierge Support Pass",
+                "action": "Provision instant 90-day complimentary VIP Tech Support & scheduled setup review.",
+                "expected_impact": "-18% Churn Probability",
+                "department": "Customer Support Operations",
+                "urgency": "Immediate",
+                "counterfactual_feature": "TechSupport",
+                "counterfactual_target": "Yes"
+            },
+            {
+                "trigger_feature": "MonthlyCharges",
+                "op": ">",
+                "val": 75.0,
+                "title": "Plan Optimization & Service Bundling Discount",
+                "action": "Initiate automated rate plan audit and apply $15/mo fiber multi-service bundle credit.",
+                "expected_impact": "-14% Churn Probability",
+                "department": "Account Management",
+                "urgency": "Medium",
+                "counterfactual_feature": "MonthlyCharges",
+                "counterfactual_target_delta": -15.0
+            },
+            {
+                "trigger_feature": "OnlineSecurity",
+                "op": "in",
+                "val": ["No", "0", "No internet service"],
+                "title": "Cyber Shield Security Suite Onboarding",
+                "action": "Deploy free premium cyber protection and automated threat monitoring for 6 months.",
+                "expected_impact": "-12% Churn Probability",
+                "department": "Product Experience",
+                "urgency": "Medium",
+                "counterfactual_feature": "OnlineSecurity",
+                "counterfactual_target": "Yes"
+            },
+            {
+                "trigger_feature": "PaymentMethod",
+                "op": "contains",
+                "val": "Electronic check",
+                "title": "Automated Billing Upgrade Incentive",
+                "action": "Provide a one-time $10 account credit for enrolling in AutoPay / Credit Card billing.",
+                "expected_impact": "-9% Churn Probability",
+                "department": "Billing Operations",
+                "urgency": "Low",
+                "counterfactual_feature": "PaymentMethod",
+                "counterfactual_target": "Credit card (automatic)"
+            }
+        ]
+    },
+    "bank": {
+        "id": "bank",
+        "name": "Banking & FinTech",
+        "selector_label": "🏦 Banking & FinTech",
+        "description": "Retail banking relationship health & deposit attrition risk",
+        "dataset_path": "data/bank.csv",
+        "fallback_dataset_path": "datasets/Bank Customer Churn Prediction.csv",
+        "id_column": "customer_id",
+        "target_column": "churn",
+        "target_positive_value": 1,
+        "currency_symbol": "₹",
+        "revenue_column": "balance",
+        "tenure_column": "tenure",
+        "drop_columns": ["customer_id", "RowNumber", "Surname", "row_number", "surname"],
+        "numeric_features": [
+            "credit_score",
+            "age",
+            "tenure",
+            "balance",
+            "products_number",
+            "estimated_salary"
+        ],
+        "categorical_features": [
+            "country",
+            "gender",
+            "credit_card",
+            "active_member"
+        ],
+        "theme": {
+            "name": "Emerald / Mint Teal / Gold",
+            "primary": "#059669",
+            "primary_light": "#10B981",
+            "primary_hover": "#047857",
+            "surface": "#022C22",
+            "surface_card": "#064E3B",
+            "surface_light": "#065F46",
+            "border": "rgba(16, 185, 129, 0.25)",
+            "border_subtle": "rgba(255, 255, 255, 0.08)",
+            "badge_bg": "rgba(16, 185, 129, 0.15)",
+            "badge_text": "#34D399",
+            "accent_glow": "rgba(5, 150, 105, 0.35)",
+            "danger": "#F43F5E",
+            "warning": "#FBBF24",
+            "safe": "#10B981",
+            "text_main": "#ECFDF5",
+            "text_muted": "#A7F3D0",
+            "chart_palette": ["#059669", "#10B981", "#34D399", "#F59E0B", "#047857"],
+            "gauge_gradient": ["#10B981", "#34D399", "#F59E0B", "#F43F5E"],
+            "icon": "🏦"
+        },
+        "prescriptive_rules": [
+            {
+                "trigger_feature": "active_member",
+                "op": "==",
+                "val": 0,
+                "title": "Dormancy Re-engagement: Premium Zero-Fee Card & Yield Booster",
+                "action": "Activate targeted high-yield savings bonus (+0.75% APY) & waive annual fees on premium cards.",
+                "expected_impact": "-31% Churn Probability",
+                "department": "Private Banking & Retail Growth",
+                "urgency": "Immediate",
+                "counterfactual_feature": "active_member",
+                "counterfactual_target": 1
+            },
+            {
+                "trigger_feature": "products_number",
+                "op": "==",
+                "val": 1,
+                "title": "Relationship Depth Campaign: Wealth & SIP Portfolio Nudge",
+                "action": "Offer pre-approved robo-advisory wealth consultation with $50 bonus funding credit.",
+                "expected_impact": "-22% Churn Probability",
+                "department": "Wealth Advisory",
+                "urgency": "High",
+                "counterfactual_feature": "products_number",
+                "counterfactual_target": 2
+            },
+            {
+                "trigger_feature": "balance",
+                "op": "==",
+                "val": 0.0,
+                "title": "Zero-Balance Liquidity Incentive & Direct Deposit Match",
+                "action": "Deploy $100 recurring payroll direct-deposit match and overdraft protection waiver.",
+                "expected_impact": "-19% Churn Probability",
+                "department": "Deposit Operations",
+                "urgency": "High",
+                "counterfactual_feature": "balance",
+                "counterfactual_target_delta": 2500.0
+            },
+            {
+                "trigger_feature": "age",
+                "op": ">=",
+                "val": 45.0,
+                "title": "Senior Premier Banking Concierge",
+                "action": "Assign dedicated wealth planner and personalized retirement asset protection consultation.",
+                "expected_impact": "-15% Churn Probability",
+                "department": "Affluent Services",
+                "urgency": "Medium",
+                "counterfactual_feature": "active_member",
+                "counterfactual_target": 1
+            },
+            {
+                "trigger_feature": "credit_card",
+                "op": "==",
+                "val": 0,
+                "title": "Cashback Rewards Card Enrollment",
+                "action": "Deliver instant digital issuance for 2% flat cashback card with zero foreign transaction fees.",
+                "expected_impact": "-11% Churn Probability",
+                "department": "Card Products",
+                "urgency": "Low",
+                "counterfactual_feature": "credit_card",
+                "counterfactual_target": 1
+            }
+        ]
+    },
+    "ecommerce": {
+        "id": "ecommerce",
+        "name": "E-Commerce & Retail",
+        "selector_label": "🛍️ E-Commerce & Retail",
+        "description": "Shopper repurchase velocity & customer lifetime retention (E-Commerce Cohort)",
+        "dataset_path": "data/ecommerce.csv",
+        "fallback_dataset_path": "datasets/data_ecommerce_customer_churn.csv",
+        "id_column": "CustomerID",
+        "target_column": "Churn",
+        "target_positive_value": 1,
+        "currency_symbol": "₹",
+        "revenue_column": "CashbackAmount",
+        "tenure_column": "Tenure",
+        "drop_columns": ["CustomerID", "customer_id"],
+        "numeric_features": [
+            "Tenure",
+            "WarehouseToHome",
+            "NumberOfDeviceRegistered",
+            "SatisfactionScore",
+            "NumberOfAddress",
+            "DaySinceLastOrder",
+            "CashbackAmount"
+        ],
+        "categorical_features": [
+            "PreferedOrderCat",
+            "MaritalStatus",
+            "Complain"
+        ],
+        "theme": {
+            "name": "Sunset Coral / Crimson Amber",
+            "primary": "#EA580C",
+            "primary_light": "#FB923C",
+            "primary_hover": "#C2410C",
+            "surface": "#1C1917",
+            "surface_card": "#292524",
+            "surface_light": "#44403C",
+            "border": "rgba(251, 146, 60, 0.25)",
+            "border_subtle": "rgba(255, 255, 255, 0.08)",
+            "badge_bg": "rgba(251, 146, 60, 0.15)",
+            "badge_text": "#FB923C",
+            "accent_glow": "rgba(234, 88, 12, 0.35)",
+            "danger": "#EF4444",
+            "warning": "#F59E0B",
+            "safe": "#10B981",
+            "text_main": "#FFF7ED",
+            "text_muted": "#FED7AA",
+            "chart_palette": ["#EA580C", "#FB923C", "#F97316", "#FBBF24", "#C2410C"],
+            "gauge_gradient": ["#10B981", "#FBBF24", "#FB923C", "#EA580C"],
+            "icon": "🛍️"
+        },
+        "prescriptive_rules": [
+            {
+                "trigger_feature": "Complain",
+                "op": "==",
+                "val": 1,
+                "title": "High-Priority CX Escalation & Instant Wallet Credit",
+                "action": "Credit $25 instant shopping balance and schedule senior care manager follow-up within 2 hours.",
+                "expected_impact": "-35% Churn Probability",
+                "department": "Executive Customer Experience",
+                "urgency": "Immediate",
+                "counterfactual_feature": "Complain",
+                "counterfactual_target": 0
+            },
+            {
+                "trigger_feature": "DaySinceLastOrder",
+                "op": ">",
+                "val": 15.0,
+                "title": "Win-Back Dynamic Discount & Abandoned Cart Recovery",
+                "action": "Deliver personalized 20% promotional coupon on top browsed category with 72-hour validity.",
+                "expected_impact": "-24% Churn Probability",
+                "department": "Lifecycle CRM Marketing",
+                "urgency": "High",
+                "counterfactual_feature": "DaySinceLastOrder",
+                "counterfactual_target_delta": -12.0
+            },
+            {
+                "trigger_feature": "SatisfactionScore",
+                "op": "<=",
+                "val": 2.0,
+                "title": "Customer Satisfaction Recovery Team Consultation",
+                "action": "Trigger post-purchase satisfaction interview, return guarantee, and VIP expedited dispatch.",
+                "expected_impact": "-20% Churn Probability",
+                "department": "Service Quality Assurance",
+                "urgency": "Immediate",
+                "counterfactual_feature": "SatisfactionScore",
+                "counterfactual_target": 5
+            },
+            {
+                "trigger_feature": "WarehouseToHome",
+                "op": ">",
+                "val": 20.0,
+                "title": "Free Express Fulfillment Route Priority",
+                "action": "Upgrade shipping tier to regional micro-fulfillment center delivery with zero delivery fee.",
+                "expected_impact": "-16% Churn Probability",
+                "department": "Logistics & Fulfillment",
+                "urgency": "Medium",
+                "counterfactual_feature": "WarehouseToHome",
+                "counterfactual_target_delta": -12.0
+            },
+            {
+                "trigger_feature": "CashbackAmount",
+                "op": "<",
+                "val": 130.0,
+                "title": "Tiered Loyalty Cashback Multiplier (2x Points)",
+                "action": "Grant 30-day double cashback status across grocery, electronics, and fashion orders.",
+                "expected_impact": "-14% Churn Probability",
+                "department": "Loyalty & Rewards",
+                "urgency": "Medium",
+                "counterfactual_feature": "CashbackAmount",
+                "counterfactual_target_delta": 50.0
+            }
+        ]
+    }
+}

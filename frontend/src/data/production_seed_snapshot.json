@@ -1,0 +1,1140 @@
+{
+  "users": [
+    {
+      "email": "superadmin@insight.com",
+      "name": "Dr. Ragaventhiran J",
+      "role": "SUPER_ADMIN",
+      "assignedIndustry": "all",
+      "designation": "Principal Project Guide & Chief AI Officer",
+      "status": "ACTIVE",
+      "reputation": {
+        "reviewed": 160,
+        "approved": 152,
+        "alignmentScore": 98.6,
+        "tier": "Chief Director"
+      }
+    },
+    {
+      "email": "telecomadmin@insight.com",
+      "name": "Dr. Chatrapathy K",
+      "role": "INDUSTRY_ADMIN",
+      "assignedIndustry": "telecom",
+      "designation": "Center Lead & Telecom Retention Admin",
+      "status": "ACTIVE",
+      "reputation": {
+        "reviewed": 110,
+        "approved": 102,
+        "alignmentScore": 96.2,
+        "tier": "Domain Executive"
+      }
+    },
+    {
+      "email": "bankingadmin@insight.com",
+      "name": "Rashmi S",
+      "role": "INDUSTRY_ADMIN",
+      "assignedIndustry": "banking",
+      "designation": "VP Banking & Wealth Retention Lead",
+      "status": "ACTIVE",
+      "reputation": {
+        "reviewed": 98,
+        "approved": 91,
+        "alignmentScore": 95,
+        "tier": "Domain Executive"
+      }
+    },
+    {
+      "email": "ecommerceadmin@insight.com",
+      "name": "Akshatha K Patil",
+      "role": "INDUSTRY_ADMIN",
+      "assignedIndustry": "ecommerce",
+      "designation": "Head of E-Commerce Growth & Retention",
+      "status": "ACTIVE",
+      "reputation": {
+        "reviewed": 85,
+        "approved": 79,
+        "alignmentScore": 93.4,
+        "tier": "Domain Executive"
+      }
+    },
+    {
+      "email": "karthik.telecom@insight.com",
+      "name": "Karthik Sundaram",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "designation": "Senior Telecom Retention Strategist",
+      "status": "ACTIVE",
+      "reputation": {
+        "reviewed": 52,
+        "approved": 47,
+        "alignmentScore": 92.1,
+        "tier": "Senior Strategist"
+      }
+    },
+    {
+      "email": "ananya.banking@insight.com",
+      "name": "Ananya Roy",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "designation": "FinTech Portfolio & Churn Analyst",
+      "status": "ACTIVE",
+      "reputation": {
+        "reviewed": 64,
+        "approved": 59,
+        "alignmentScore": 94.2,
+        "tier": "Senior Strategist"
+      }
+    },
+    {
+      "email": "vikram.ecommerce@insight.com",
+      "name": "Vikramaditya Rao",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "designation": "E-Commerce Customer Lifecycle Analyst",
+      "status": "ACTIVE",
+      "reputation": {
+        "reviewed": 44,
+        "approved": 39,
+        "alignmentScore": 90.8,
+        "tier": "Lead Strategist"
+      }
+    }
+  ],
+  "retention_logs": [
+    {
+      "caseId": "CASE-TEL-1042",
+      "industry": "telecom",
+      "customerId": "7590-VHVEG",
+      "customerName": "Airtel Enterprise Fiber Client #12",
+      "churnRisk": 0.86,
+      "topDriver": "Contract == Month-to-Month (+0.34 SHAP)",
+      "analystAction": "Approved 1-Year Tariff migration with ₹500 recurring cashback",
+      "status": "RETAINED",
+      "financialImpact": "+₹14,200 annual CLV saved",
+      "analystName": "Karthik Sundaram",
+      "timestamp": "1 hour ago"
+    },
+    {
+      "caseId": "CASE-BNK-4421",
+      "industry": "banking",
+      "customerId": "15634602",
+      "customerName": "HDFC Wealth & Priority Account",
+      "churnRisk": 0.79,
+      "topDriver": "IsActiveMember == 0 (+0.41 SHAP)",
+      "analystAction": "Dedicated Relationship Manager assigned + Zero-fee credit card upgrade",
+      "status": "RETAINED",
+      "financialImpact": "+₹1,85,000 balance preserved",
+      "analystName": "Ananya Roy",
+      "timestamp": "3 hours ago"
+    },
+    {
+      "caseId": "CASE-ECOM-7890",
+      "industry": "ecommerce",
+      "customerId": "CUST-9921",
+      "customerName": "Flipkart Prime Retail Account",
+      "churnRisk": 0.91,
+      "topDriver": "Complain == 1 & Delivery Delay > 4 days",
+      "analystAction": "Dispatched instant ₹300 wallet credit & expedited priority dispatch",
+      "status": "IN_PROGRESS",
+      "financialImpact": "Awaiting customer response",
+      "analystName": "Vikramaditya Rao",
+      "timestamp": "5 hours ago"
+    },
+    {
+      "caseId": "CASE-TEL-1088",
+      "industry": "telecom",
+      "customerId": "5575-GNVDE",
+      "customerName": "Jio Fiber Commercial Line #89",
+      "churnRisk": 0.73,
+      "topDriver": "TechSupport == No (+0.28 SHAP)",
+      "analystAction": "Complimentary 90-day VIP Router Support Pass dispatched",
+      "status": "RETAINED",
+      "financialImpact": "+₹8,600 annual CLV saved",
+      "analystName": "Karthik Sundaram",
+      "timestamp": "1 day ago"
+    }
+  ],
+  "alert_feed": [
+    {
+      "alertId": "ALT-901",
+      "industry": "telecom",
+      "customerId": "3668-QPYBK",
+      "riskScore": "88.4%",
+      "severity": "CRITICAL",
+      "triggerReason": "Month-to-month contract & 3 failed payment attempts",
+      "timeAgo": "12m ago"
+    },
+    {
+      "alertId": "ALT-902",
+      "industry": "banking",
+      "customerId": "15647311",
+      "riskScore": "76.1%",
+      "severity": "HIGH",
+      "triggerReason": "Zero balance swing & inactive status past 60 days",
+      "timeAgo": "24m ago"
+    },
+    {
+      "alertId": "ALT-903",
+      "industry": "ecommerce",
+      "customerId": "CUST-4110",
+      "riskScore": "82.5%",
+      "severity": "CRITICAL",
+      "triggerReason": "Unresolved damaged-item ticket logged > 72 hours",
+      "timeAgo": "41m ago"
+    }
+  ],
+  "model_telemetry": {
+    "telecom": {
+      "modelType": "XGBoost v2.4 (Ensemble)",
+      "prAuc": 0.842,
+      "rocAuc": 0.891,
+      "recall": 0.814,
+      "lastRetrained": "Today at 04:00 AM UTC",
+      "driftIndex": "0.018 (Negligible)",
+      "monitoredAccounts": 7043,
+      "atRiskRate": "26.5%"
+    },
+    "banking": {
+      "modelType": "LightGBM Classifier",
+      "prAuc": 0.819,
+      "rocAuc": 0.874,
+      "recall": 0.792,
+      "lastRetrained": "Yesterday at 04:00 AM UTC",
+      "driftIndex": "0.022 (Healthy)",
+      "monitoredAccounts": 10000,
+      "atRiskRate": "20.4%"
+    },
+    "ecommerce": {
+      "modelType": "CatBoost Gradient Forest",
+      "prAuc": 0.831,
+      "rocAuc": 0.885,
+      "recall": 0.83,
+      "lastRetrained": "2 days ago",
+      "driftIndex": "0.015 (Optimal)",
+      "monitoredAccounts": 5630,
+      "atRiskRate": "16.8%"
+    }
+  },
+  "seededAt": "2026-10-29T16:45:37.674Z",
+  "users_by_email": {
+    "superadmin@insight.com": {
+      "uid": "1hPC8pqjSwf7w4yFSWRcY7XADa13",
+      "email": "superadmin@insight.com",
+      "name": "Dr. Ragaventhiran J",
+      "role": "SUPER_ADMIN",
+      "assignedIndustry": "all",
+      "status": "ACTIVE",
+      "designation": "Principal Project Guide & Chief AI Officer",
+      "createdAt": "2026-10-29T17:11:01.557Z"
+    },
+    "1hPC8pqjSwf7w4yFSWRcY7XADa13": {
+      "uid": "1hPC8pqjSwf7w4yFSWRcY7XADa13",
+      "email": "superadmin@insight.com",
+      "name": "Dr. Ragaventhiran J",
+      "role": "SUPER_ADMIN",
+      "assignedIndustry": "all",
+      "status": "ACTIVE",
+      "designation": "Principal Project Guide & Chief AI Officer",
+      "createdAt": "2026-10-29T17:11:01.557Z"
+    },
+    "telecomadmin@insight.com": {
+      "uid": "pMFqZUjjbZQ145BFTcngYBHlKcE2",
+      "email": "telecomadmin@insight.com",
+      "name": "Dr. Chatrapathy K",
+      "role": "INDUSTRY_ADMIN",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Center Lead & Telecom Retention Admin",
+      "createdAt": "2026-10-29T17:11:05.098Z"
+    },
+    "pMFqZUjjbZQ145BFTcngYBHlKcE2": {
+      "uid": "pMFqZUjjbZQ145BFTcngYBHlKcE2",
+      "email": "telecomadmin@insight.com",
+      "name": "Dr. Chatrapathy K",
+      "role": "INDUSTRY_ADMIN",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Center Lead & Telecom Retention Admin",
+      "createdAt": "2026-10-29T17:11:05.098Z"
+    },
+    "bankingadmin@insight.com": {
+      "uid": "mqWhuCbVpChHpM1KoqzLpsgKHNi1",
+      "email": "bankingadmin@insight.com",
+      "name": "Rashmi S",
+      "role": "INDUSTRY_ADMIN",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "VP Banking & Wealth Retention Lead",
+      "createdAt": "2026-10-29T17:11:08.671Z"
+    },
+    "mqWhuCbVpChHpM1KoqzLpsgKHNi1": {
+      "uid": "mqWhuCbVpChHpM1KoqzLpsgKHNi1",
+      "email": "bankingadmin@insight.com",
+      "name": "Rashmi S",
+      "role": "INDUSTRY_ADMIN",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "VP Banking & Wealth Retention Lead",
+      "createdAt": "2026-10-29T17:11:08.671Z"
+    },
+    "ecommerceadmin@insight.com": {
+      "uid": "M0BKzObvvsTShDwRJS1l7JlGjNI3",
+      "email": "ecommerceadmin@insight.com",
+      "name": "Akshatha K Patil",
+      "role": "INDUSTRY_ADMIN",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Head of E-Commerce Growth & Retention",
+      "createdAt": "2026-10-29T17:11:12.173Z"
+    },
+    "M0BKzObvvsTShDwRJS1l7JlGjNI3": {
+      "uid": "M0BKzObvvsTShDwRJS1l7JlGjNI3",
+      "email": "ecommerceadmin@insight.com",
+      "name": "Akshatha K Patil",
+      "role": "INDUSTRY_ADMIN",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Head of E-Commerce Growth & Retention",
+      "createdAt": "2026-10-29T17:11:12.173Z"
+    },
+    "karthik.telecom@insight.com": {
+      "uid": "neLV6DwNlFaa5PZoAhgBvcx4hN32",
+      "email": "karthik.telecom@insight.com",
+      "name": "Karthik Sundaram",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Senior Telecom Retention Strategist",
+      "createdAt": "2026-10-29T17:11:19.360Z"
+    },
+    "neLV6DwNlFaa5PZoAhgBvcx4hN32": {
+      "uid": "neLV6DwNlFaa5PZoAhgBvcx4hN32",
+      "email": "karthik.telecom@insight.com",
+      "name": "Karthik Sundaram",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Senior Telecom Retention Strategist",
+      "createdAt": "2026-10-29T17:11:19.360Z"
+    },
+    "ananya.banking@insight.com": {
+      "uid": "PtuV1AAl39VrUwpNnjDMPNDgSXG3",
+      "email": "ananya.banking@insight.com",
+      "name": "Ananya Roy",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "FinTech Portfolio & Churn Analyst",
+      "createdAt": "2026-10-29T17:11:56.501Z"
+    },
+    "PtuV1AAl39VrUwpNnjDMPNDgSXG3": {
+      "uid": "PtuV1AAl39VrUwpNnjDMPNDgSXG3",
+      "email": "ananya.banking@insight.com",
+      "name": "Ananya Roy",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "FinTech Portfolio & Churn Analyst",
+      "createdAt": "2026-10-29T17:11:56.501Z"
+    },
+    "vikram.ecommerce@insight.com": {
+      "uid": "IRCNKx1ZIiO3veW4IVPL4zVEUcS2",
+      "email": "vikram.ecommerce@insight.com",
+      "name": "Vikramaditya Rao",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "E-Commerce Customer Lifecycle Analyst",
+      "createdAt": "2026-10-29T17:12:33.380Z"
+    },
+    "IRCNKx1ZIiO3veW4IVPL4zVEUcS2": {
+      "uid": "IRCNKx1ZIiO3veW4IVPL4zVEUcS2",
+      "email": "vikram.ecommerce@insight.com",
+      "name": "Vikramaditya Rao",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "E-Commerce Customer Lifecycle Analyst",
+      "createdAt": "2026-10-29T17:12:33.380Z"
+    },
+    "rachana.telecom@insight.com": {
+      "uid": "372150HUQpQGawmaDzym4ZiktX12",
+      "email": "rachana.telecom@insight.com",
+      "name": "Rachana P",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Lead Retention Strategist",
+      "createdAt": "2026-10-29T17:11:15.860Z"
+    },
+    "372150HUQpQGawmaDzym4ZiktX12": {
+      "uid": "372150HUQpQGawmaDzym4ZiktX12",
+      "email": "rachana.telecom@insight.com",
+      "name": "Rachana P",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Lead Retention Strategist",
+      "createdAt": "2026-10-29T17:11:15.860Z"
+    },
+    "rohan.telecom@insight.com": {
+      "uid": "ysJTEZqHpLeRpaCDd1GxScNamdm1",
+      "email": "rohan.telecom@insight.com",
+      "name": "Rohan Kulkarni",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Telecom Churn Analyst",
+      "createdAt": "2026-10-29T17:11:23.096Z"
+    },
+    "ysJTEZqHpLeRpaCDd1GxScNamdm1": {
+      "uid": "ysJTEZqHpLeRpaCDd1GxScNamdm1",
+      "email": "rohan.telecom@insight.com",
+      "name": "Rohan Kulkarni",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Telecom Churn Analyst",
+      "createdAt": "2026-10-29T17:11:23.096Z"
+    },
+    "sneha.telecom@insight.com": {
+      "uid": "HZ3AQL7MwPcND0APeDaylummMhH2",
+      "email": "sneha.telecom@insight.com",
+      "name": "Sneha Deshmukh",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Telecom Churn Analyst",
+      "createdAt": "2026-10-29T17:11:26.839Z"
+    },
+    "HZ3AQL7MwPcND0APeDaylummMhH2": {
+      "uid": "HZ3AQL7MwPcND0APeDaylummMhH2",
+      "email": "sneha.telecom@insight.com",
+      "name": "Sneha Deshmukh",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Telecom Churn Analyst",
+      "createdAt": "2026-10-29T17:11:26.839Z"
+    },
+    "manoj.telecom@insight.com": {
+      "uid": "3mlaeYOCsZe6eabl7XejcgLgEMf2",
+      "email": "manoj.telecom@insight.com",
+      "name": "Manoj Hegde",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Telecom Risk Analyst",
+      "createdAt": "2026-10-29T17:11:30.580Z"
+    },
+    "3mlaeYOCsZe6eabl7XejcgLgEMf2": {
+      "uid": "3mlaeYOCsZe6eabl7XejcgLgEMf2",
+      "email": "manoj.telecom@insight.com",
+      "name": "Manoj Hegde",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Telecom Risk Analyst",
+      "createdAt": "2026-10-29T17:11:30.580Z"
+    },
+    "divya.telecom@insight.com": {
+      "uid": "Wz2lEXczEdO2hBPKAj7NEP1t8H02",
+      "email": "divya.telecom@insight.com",
+      "name": "Divya Bharathi",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Telecom Risk Analyst",
+      "createdAt": "2026-10-29T17:11:34.287Z"
+    },
+    "Wz2lEXczEdO2hBPKAj7NEP1t8H02": {
+      "uid": "Wz2lEXczEdO2hBPKAj7NEP1t8H02",
+      "email": "divya.telecom@insight.com",
+      "name": "Divya Bharathi",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Telecom Risk Analyst",
+      "createdAt": "2026-10-29T17:11:34.287Z"
+    },
+    "pranav.telecom@insight.com": {
+      "uid": "ABrPS9BKDTWMgHX0D9psrrtzUD93",
+      "email": "pranav.telecom@insight.com",
+      "name": "Pranav Bhat",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Telecom Retention Specialist",
+      "createdAt": "2026-10-29T17:11:37.999Z"
+    },
+    "ABrPS9BKDTWMgHX0D9psrrtzUD93": {
+      "uid": "ABrPS9BKDTWMgHX0D9psrrtzUD93",
+      "email": "pranav.telecom@insight.com",
+      "name": "Pranav Bhat",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Telecom Retention Specialist",
+      "createdAt": "2026-10-29T17:11:37.999Z"
+    },
+    "shreya.telecom@insight.com": {
+      "uid": "CM5PBtUtP5W2ViqrtbPVrLBzbZt1",
+      "email": "shreya.telecom@insight.com",
+      "name": "Shreya Shetty",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Telecom Retention Specialist",
+      "createdAt": "2026-10-29T17:11:41.721Z"
+    },
+    "CM5PBtUtP5W2ViqrtbPVrLBzbZt1": {
+      "uid": "CM5PBtUtP5W2ViqrtbPVrLBzbZt1",
+      "email": "shreya.telecom@insight.com",
+      "name": "Shreya Shetty",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Telecom Retention Specialist",
+      "createdAt": "2026-10-29T17:11:41.721Z"
+    },
+    "chethan.telecom@insight.com": {
+      "uid": "3q1ANmGih8M9DFXUoUlT5YoYKVA3",
+      "email": "chethan.telecom@insight.com",
+      "name": "Chethan Kumar",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Network Churn Analyst",
+      "createdAt": "2026-10-29T17:11:45.485Z"
+    },
+    "3q1ANmGih8M9DFXUoUlT5YoYKVA3": {
+      "uid": "3q1ANmGih8M9DFXUoUlT5YoYKVA3",
+      "email": "chethan.telecom@insight.com",
+      "name": "Chethan Kumar",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Network Churn Analyst",
+      "createdAt": "2026-10-29T17:11:45.485Z"
+    },
+    "aishwarya.telecom@insight.com": {
+      "uid": "MFJrDAlzCYNEvKGw3ZnC5wB384k2",
+      "email": "aishwarya.telecom@insight.com",
+      "name": "Aishwarya Gowda",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Network Churn Analyst",
+      "createdAt": "2026-10-29T17:11:49.170Z"
+    },
+    "MFJrDAlzCYNEvKGw3ZnC5wB384k2": {
+      "uid": "MFJrDAlzCYNEvKGw3ZnC5wB384k2",
+      "email": "aishwarya.telecom@insight.com",
+      "name": "Aishwarya Gowda",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "status": "ACTIVE",
+      "designation": "Network Churn Analyst",
+      "createdAt": "2026-10-29T17:11:49.170Z"
+    },
+    "rachana.banking@insight.com": {
+      "uid": "E5RhiE0OEURXT6ppExj60GHoChw1",
+      "email": "rachana.banking@insight.com",
+      "name": "Rachana P",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "Lead Retention Strategist",
+      "createdAt": "2026-10-29T17:11:52.993Z"
+    },
+    "E5RhiE0OEURXT6ppExj60GHoChw1": {
+      "uid": "E5RhiE0OEURXT6ppExj60GHoChw1",
+      "email": "rachana.banking@insight.com",
+      "name": "Rachana P",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "Lead Retention Strategist",
+      "createdAt": "2026-10-29T17:11:52.993Z"
+    },
+    "nikhil.banking@insight.com": {
+      "uid": "7yBtIwyp53NQ5dXzm8fZwOh7rkl2",
+      "email": "nikhil.banking@insight.com",
+      "name": "Nikhil Kamath",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "Wealth Portfolio Analyst",
+      "createdAt": "2026-10-29T17:12:00.231Z"
+    },
+    "7yBtIwyp53NQ5dXzm8fZwOh7rkl2": {
+      "uid": "7yBtIwyp53NQ5dXzm8fZwOh7rkl2",
+      "email": "nikhil.banking@insight.com",
+      "name": "Nikhil Kamath",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "Wealth Portfolio Analyst",
+      "createdAt": "2026-10-29T17:12:00.231Z"
+    },
+    "pooja.banking@insight.com": {
+      "uid": "n1nq5xEViSdIJ1jclqAmHn3gKlf1",
+      "email": "pooja.banking@insight.com",
+      "name": "Pooja Kulkarni",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "Wealth Portfolio Analyst",
+      "createdAt": "2026-10-29T17:12:03.964Z"
+    },
+    "n1nq5xEViSdIJ1jclqAmHn3gKlf1": {
+      "uid": "n1nq5xEViSdIJ1jclqAmHn3gKlf1",
+      "email": "pooja.banking@insight.com",
+      "name": "Pooja Kulkarni",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "Wealth Portfolio Analyst",
+      "createdAt": "2026-10-29T17:12:03.964Z"
+    },
+    "aditya.banking@insight.com": {
+      "uid": "KrdBjBRjFeOmuRTuVyrw13DPerh1",
+      "email": "aditya.banking@insight.com",
+      "name": "Aditya Joshi",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "Credit & Deposits Analyst",
+      "createdAt": "2026-10-29T17:12:07.669Z"
+    },
+    "KrdBjBRjFeOmuRTuVyrw13DPerh1": {
+      "uid": "KrdBjBRjFeOmuRTuVyrw13DPerh1",
+      "email": "aditya.banking@insight.com",
+      "name": "Aditya Joshi",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "Credit & Deposits Analyst",
+      "createdAt": "2026-10-29T17:12:07.669Z"
+    },
+    "keerthi.banking@insight.com": {
+      "uid": "Q8hJSm4XljZHnOBa0C4KOihBnRu1",
+      "email": "keerthi.banking@insight.com",
+      "name": "Keerthi Narayanan",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "Credit & Deposits Analyst",
+      "createdAt": "2026-10-29T17:12:11.359Z"
+    },
+    "Q8hJSm4XljZHnOBa0C4KOihBnRu1": {
+      "uid": "Q8hJSm4XljZHnOBa0C4KOihBnRu1",
+      "email": "keerthi.banking@insight.com",
+      "name": "Keerthi Narayanan",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "Credit & Deposits Analyst",
+      "createdAt": "2026-10-29T17:12:11.359Z"
+    },
+    "sandeep.banking@insight.com": {
+      "uid": "HgRl2sr5OGagOkf5SuZ22153g2z1",
+      "email": "sandeep.banking@insight.com",
+      "name": "Sandeep Varma",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "FinTech Risk Analyst",
+      "createdAt": "2026-10-29T17:12:15.068Z"
+    },
+    "HgRl2sr5OGagOkf5SuZ22153g2z1": {
+      "uid": "HgRl2sr5OGagOkf5SuZ22153g2z1",
+      "email": "sandeep.banking@insight.com",
+      "name": "Sandeep Varma",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "FinTech Risk Analyst",
+      "createdAt": "2026-10-29T17:12:15.068Z"
+    },
+    "bhavana.banking@insight.com": {
+      "uid": "IKyD8CqeEqQzAoiXHT0asE6ozn63",
+      "email": "bhavana.banking@insight.com",
+      "name": "Bhavana M",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "FinTech Risk Analyst",
+      "createdAt": "2026-10-29T17:12:18.777Z"
+    },
+    "IKyD8CqeEqQzAoiXHT0asE6ozn63": {
+      "uid": "IKyD8CqeEqQzAoiXHT0asE6ozn63",
+      "email": "bhavana.banking@insight.com",
+      "name": "Bhavana M",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "FinTech Risk Analyst",
+      "createdAt": "2026-10-29T17:12:18.777Z"
+    },
+    "harish.banking@insight.com": {
+      "uid": "O5q0DOgNw0Nyt2MGtMDCCBGbHkF3",
+      "email": "harish.banking@insight.com",
+      "name": "Harish Raghavan",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "Asset Retention Analyst",
+      "createdAt": "2026-10-29T17:12:22.479Z"
+    },
+    "O5q0DOgNw0Nyt2MGtMDCCBGbHkF3": {
+      "uid": "O5q0DOgNw0Nyt2MGtMDCCBGbHkF3",
+      "email": "harish.banking@insight.com",
+      "name": "Harish Raghavan",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "Asset Retention Analyst",
+      "createdAt": "2026-10-29T17:12:22.479Z"
+    },
+    "meghna.banking@insight.com": {
+      "uid": "MKpvCLrpKeekNgXaCKZ92XStGud2",
+      "email": "meghna.banking@insight.com",
+      "name": "Meghna Pai",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "Asset Retention Analyst",
+      "createdAt": "2026-10-29T17:12:26.162Z"
+    },
+    "MKpvCLrpKeekNgXaCKZ92XStGud2": {
+      "uid": "MKpvCLrpKeekNgXaCKZ92XStGud2",
+      "email": "meghna.banking@insight.com",
+      "name": "Meghna Pai",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "status": "ACTIVE",
+      "designation": "Asset Retention Analyst",
+      "createdAt": "2026-10-29T17:12:26.162Z"
+    },
+    "rachana.ecommerce@insight.com": {
+      "uid": "4KpG3xROwAVFFl5btWDEpIof6mN2",
+      "email": "rachana.ecommerce@insight.com",
+      "name": "Rachana P",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Lead Retention Strategist",
+      "createdAt": "2026-10-29T17:12:29.861Z"
+    },
+    "4KpG3xROwAVFFl5btWDEpIof6mN2": {
+      "uid": "4KpG3xROwAVFFl5btWDEpIof6mN2",
+      "email": "rachana.ecommerce@insight.com",
+      "name": "Rachana P",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Lead Retention Strategist",
+      "createdAt": "2026-10-29T17:12:29.861Z"
+    },
+    "niharika.ecommerce@insight.com": {
+      "uid": "QZhYGfNEDITdXgArOYqEeh0LV193",
+      "email": "niharika.ecommerce@insight.com",
+      "name": "Niharika Sen",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Customer Lifecycle Analyst",
+      "createdAt": "2026-10-29T17:12:37.100Z"
+    },
+    "QZhYGfNEDITdXgArOYqEeh0LV193": {
+      "uid": "QZhYGfNEDITdXgArOYqEeh0LV193",
+      "email": "niharika.ecommerce@insight.com",
+      "name": "Niharika Sen",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Customer Lifecycle Analyst",
+      "createdAt": "2026-10-29T17:12:37.100Z"
+    },
+    "varun.ecommerce@insight.com": {
+      "uid": "6q0ECztmmmOklsMjGVPyqkiw3Ho1",
+      "email": "varun.ecommerce@insight.com",
+      "name": "Varun Teja",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Customer Lifecycle Analyst",
+      "createdAt": "2026-10-29T17:12:40.818Z"
+    },
+    "6q0ECztmmmOklsMjGVPyqkiw3Ho1": {
+      "uid": "6q0ECztmmmOklsMjGVPyqkiw3Ho1",
+      "email": "varun.ecommerce@insight.com",
+      "name": "Varun Teja",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Customer Lifecycle Analyst",
+      "createdAt": "2026-10-29T17:12:40.818Z"
+    },
+    "tanvi.ecommerce@insight.com": {
+      "uid": "sjbsCnzg4Jd5Pzuk0hwQ9fkqjKY2",
+      "email": "tanvi.ecommerce@insight.com",
+      "name": "Tanvi Murthy",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Marketplace Retention Analyst",
+      "createdAt": "2026-10-29T17:12:44.500Z"
+    },
+    "sjbsCnzg4Jd5Pzuk0hwQ9fkqjKY2": {
+      "uid": "sjbsCnzg4Jd5Pzuk0hwQ9fkqjKY2",
+      "email": "tanvi.ecommerce@insight.com",
+      "name": "Tanvi Murthy",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Marketplace Retention Analyst",
+      "createdAt": "2026-10-29T17:12:44.500Z"
+    },
+    "kiran.ecommerce@insight.com": {
+      "uid": "LOBqMesRJ6OfEybNfxE9sseiYOE2",
+      "email": "kiran.ecommerce@insight.com",
+      "name": "Kiran Nayak",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Marketplace Retention Analyst",
+      "createdAt": "2026-10-29T17:12:48.803Z"
+    },
+    "LOBqMesRJ6OfEybNfxE9sseiYOE2": {
+      "uid": "LOBqMesRJ6OfEybNfxE9sseiYOE2",
+      "email": "kiran.ecommerce@insight.com",
+      "name": "Kiran Nayak",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Marketplace Retention Analyst",
+      "createdAt": "2026-10-29T17:12:48.803Z"
+    },
+    "deepika.ecommerce@insight.com": {
+      "uid": "5Mfoi5TQ84Xc9BF1cYc9ZW2Wzhg1",
+      "email": "deepika.ecommerce@insight.com",
+      "name": "Deepika Bellary",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Delivery & Logistics Analyst",
+      "createdAt": "2026-10-29T17:12:52.648Z"
+    },
+    "5Mfoi5TQ84Xc9BF1cYc9ZW2Wzhg1": {
+      "uid": "5Mfoi5TQ84Xc9BF1cYc9ZW2Wzhg1",
+      "email": "deepika.ecommerce@insight.com",
+      "name": "Deepika Bellary",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Delivery & Logistics Analyst",
+      "createdAt": "2026-10-29T17:12:52.648Z"
+    },
+    "rakesh.ecommerce@insight.com": {
+      "uid": "fzDT4tNljRcwTNung80fAEf3XFp1",
+      "email": "rakesh.ecommerce@insight.com",
+      "name": "Rakesh Poojary",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Delivery & Logistics Analyst",
+      "createdAt": "2026-10-29T17:12:56.352Z"
+    },
+    "fzDT4tNljRcwTNung80fAEf3XFp1": {
+      "uid": "fzDT4tNljRcwTNung80fAEf3XFp1",
+      "email": "rakesh.ecommerce@insight.com",
+      "name": "Rakesh Poojary",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Delivery & Logistics Analyst",
+      "createdAt": "2026-10-29T17:12:56.352Z"
+    },
+    "swathi.ecommerce@insight.com": {
+      "uid": "KniOG3YkhXXkXKUDjMDAu8PJiOI3",
+      "email": "swathi.ecommerce@insight.com",
+      "name": "Swathi Prabhu",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Customer Engagement Analyst",
+      "createdAt": "2026-10-29T17:13:00.059Z"
+    },
+    "KniOG3YkhXXkXKUDjMDAu8PJiOI3": {
+      "uid": "KniOG3YkhXXkXKUDjMDAu8PJiOI3",
+      "email": "swathi.ecommerce@insight.com",
+      "name": "Swathi Prabhu",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Customer Engagement Analyst",
+      "createdAt": "2026-10-29T17:13:00.059Z"
+    },
+    "arvind.ecommerce@insight.com": {
+      "uid": "aNdpcIP2JjOuDVhxT5VFUtv0i4R2",
+      "email": "arvind.ecommerce@insight.com",
+      "name": "Arvind Swamy",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Customer Engagement Analyst",
+      "createdAt": "2026-10-29T17:13:03.750Z"
+    },
+    "aNdpcIP2JjOuDVhxT5VFUtv0i4R2": {
+      "uid": "aNdpcIP2JjOuDVhxT5VFUtv0i4R2",
+      "email": "arvind.ecommerce@insight.com",
+      "name": "Arvind Swamy",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "status": "ACTIVE",
+      "designation": "Customer Engagement Analyst",
+      "createdAt": "2026-10-29T17:13:03.750Z"
+    }
+  },
+  "all_roster": [
+    {
+      "email": "superadmin@insight.com",
+      "name": "Dr. Ragaventhiran J",
+      "role": "SUPER_ADMIN",
+      "assignedIndustry": "all",
+      "designation": "Principal Project Guide & Chief AI Officer"
+    },
+    {
+      "email": "telecomadmin@insight.com",
+      "name": "Dr. Chatrapathy K",
+      "role": "INDUSTRY_ADMIN",
+      "assignedIndustry": "telecom",
+      "designation": "Center Lead & Telecom Retention Admin"
+    },
+    {
+      "email": "bankingadmin@insight.com",
+      "name": "Rashmi S",
+      "role": "INDUSTRY_ADMIN",
+      "assignedIndustry": "banking",
+      "designation": "VP Banking & Wealth Retention Lead"
+    },
+    {
+      "email": "ecommerceadmin@insight.com",
+      "name": "Akshatha K Patil",
+      "role": "INDUSTRY_ADMIN",
+      "assignedIndustry": "ecommerce",
+      "designation": "Head of E-Commerce Growth & Retention"
+    },
+    {
+      "email": "rachana.telecom@insight.com",
+      "name": "Rachana P",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "designation": "Lead Retention Strategist"
+    },
+    {
+      "email": "karthik.telecom@insight.com",
+      "name": "Karthik Sundaram",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "designation": "Senior Telecom Retention Strategist"
+    },
+    {
+      "email": "rohan.telecom@insight.com",
+      "name": "Rohan Kulkarni",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "designation": "Telecom Churn Analyst"
+    },
+    {
+      "email": "sneha.telecom@insight.com",
+      "name": "Sneha Deshmukh",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "designation": "Telecom Churn Analyst"
+    },
+    {
+      "email": "manoj.telecom@insight.com",
+      "name": "Manoj Hegde",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "designation": "Telecom Risk Analyst"
+    },
+    {
+      "email": "divya.telecom@insight.com",
+      "name": "Divya Bharathi",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "designation": "Telecom Risk Analyst"
+    },
+    {
+      "email": "pranav.telecom@insight.com",
+      "name": "Pranav Bhat",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "designation": "Telecom Retention Specialist"
+    },
+    {
+      "email": "shreya.telecom@insight.com",
+      "name": "Shreya Shetty",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "designation": "Telecom Retention Specialist"
+    },
+    {
+      "email": "chethan.telecom@insight.com",
+      "name": "Chethan Kumar",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "designation": "Network Churn Analyst"
+    },
+    {
+      "email": "aishwarya.telecom@insight.com",
+      "name": "Aishwarya Gowda",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "telecom",
+      "designation": "Network Churn Analyst"
+    },
+    {
+      "email": "rachana.banking@insight.com",
+      "name": "Rachana P",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "designation": "Lead Retention Strategist"
+    },
+    {
+      "email": "ananya.banking@insight.com",
+      "name": "Ananya Roy",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "designation": "FinTech Portfolio & Churn Analyst"
+    },
+    {
+      "email": "nikhil.banking@insight.com",
+      "name": "Nikhil Kamath",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "designation": "Wealth Portfolio Analyst"
+    },
+    {
+      "email": "pooja.banking@insight.com",
+      "name": "Pooja Kulkarni",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "designation": "Wealth Portfolio Analyst"
+    },
+    {
+      "email": "aditya.banking@insight.com",
+      "name": "Aditya Joshi",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "designation": "Credit & Deposits Analyst"
+    },
+    {
+      "email": "keerthi.banking@insight.com",
+      "name": "Keerthi Narayanan",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "designation": "Credit & Deposits Analyst"
+    },
+    {
+      "email": "sandeep.banking@insight.com",
+      "name": "Sandeep Varma",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "designation": "FinTech Risk Analyst"
+    },
+    {
+      "email": "bhavana.banking@insight.com",
+      "name": "Bhavana M",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "designation": "FinTech Risk Analyst"
+    },
+    {
+      "email": "harish.banking@insight.com",
+      "name": "Harish Raghavan",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "designation": "Asset Retention Analyst"
+    },
+    {
+      "email": "meghna.banking@insight.com",
+      "name": "Meghna Pai",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "banking",
+      "designation": "Asset Retention Analyst"
+    },
+    {
+      "email": "rachana.ecommerce@insight.com",
+      "name": "Rachana P",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "designation": "Lead Retention Strategist"
+    },
+    {
+      "email": "vikram.ecommerce@insight.com",
+      "name": "Vikramaditya Rao",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "designation": "E-Commerce Customer Lifecycle Analyst"
+    },
+    {
+      "email": "niharika.ecommerce@insight.com",
+      "name": "Niharika Sen",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "designation": "Customer Lifecycle Analyst"
+    },
+    {
+      "email": "varun.ecommerce@insight.com",
+      "name": "Varun Teja",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "designation": "Customer Lifecycle Analyst"
+    },
+    {
+      "email": "tanvi.ecommerce@insight.com",
+      "name": "Tanvi Murthy",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "designation": "Marketplace Retention Analyst"
+    },
+    {
+      "email": "kiran.ecommerce@insight.com",
+      "name": "Kiran Nayak",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "designation": "Marketplace Retention Analyst"
+    },
+    {
+      "email": "deepika.ecommerce@insight.com",
+      "name": "Deepika Bellary",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "designation": "Delivery & Logistics Analyst"
+    },
+    {
+      "email": "rakesh.ecommerce@insight.com",
+      "name": "Rakesh Poojary",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "designation": "Delivery & Logistics Analyst"
+    },
+    {
+      "email": "swathi.ecommerce@insight.com",
+      "name": "Swathi Prabhu",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "designation": "Customer Engagement Analyst"
+    },
+    {
+      "email": "arvind.ecommerce@insight.com",
+      "name": "Arvind Swamy",
+      "role": "INDUSTRY_ANALYST",
+      "assignedIndustry": "ecommerce",
+      "designation": "Customer Engagement Analyst"
+    }
+  ]
+}

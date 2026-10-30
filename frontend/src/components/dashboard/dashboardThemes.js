@@ -1,0 +1,78 @@
+export const SECTOR_THEMES = {
+  telecom: {
+    id: "telecom",
+    name: "Telecommunications & Connectivity",
+    shortName: "Telecom",
+    iconName: "Radio",
+    primary: "#0284C7",
+    hover: "#0369A1",
+    badge: "bg-cyan-500/10 text-cyan-400 border-cyan-500/30",
+    textAccent: "text-cyan-400",
+    borderAccent: "border-cyan-500/40",
+    ringAccent: "ring-cyan-500/40",
+    bgMuted: "bg-cyan-950/20",
+    btnPrimary: "bg-cyan-600 hover:bg-cyan-500 text-black font-bold",
+    cardGlow: "shadow-[0_0_24px_rgba(2,132,199,0.12)]",
+    chartFill: "#0284C7",
+    chartGradient: ["#0284C7", "#38BDF8"],
+  },
+  banking: {
+    id: "banking",
+    name: "Banking, FinTech & Wealth Management",
+    shortName: "Banking",
+    iconName: "Building2",
+    primary: "#059669",
+    hover: "#047857",
+    badge: "bg-emerald-500/10 text-emerald-400 border-emerald-500/30",
+    textAccent: "text-emerald-400",
+    borderAccent: "border-emerald-500/40",
+    ringAccent: "ring-emerald-500/40",
+    bgMuted: "bg-emerald-950/20",
+    btnPrimary: "bg-emerald-600 hover:bg-emerald-500 text-black font-bold",
+    cardGlow: "shadow-[0_0_24px_rgba(5,150,105,0.12)]",
+    chartFill: "#059669",
+    chartGradient: ["#059669", "#34D399"],
+  },
+  ecommerce: {
+    id: "ecommerce",
+    name: "E-Commerce & Digital Retail",
+    shortName: "E-Commerce",
+    iconName: "ShoppingBag",
+    primary: "#EA580C",
+    hover: "#C2410C",
+    badge: "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    textAccent: "text-orange-400",
+    borderAccent: "border-orange-500/40",
+    ringAccent: "ring-orange-500/40",
+    bgMuted: "bg-orange-950/20",
+    btnPrimary: "bg-orange-600 hover:bg-orange-500 text-black font-bold",
+    cardGlow: "shadow-[0_0_24px_rgba(234,88,12,0.12)]",
+    chartFill: "#EA580C",
+    chartGradient: ["#EA580C", "#FB923C"],
+  },
+  global: {
+    id: "global",
+    name: "Cross-Sector Command Deck",
+    shortName: "Global Deck",
+    iconName: "Globe",
+    primary: "#6366F1",
+    hover: "#4F46E5",
+    badge: "bg-indigo-500/10 text-indigo-400 border-indigo-500/30",
+    textAccent: "text-indigo-400",
+    borderAccent: "border-indigo-500/40",
+    ringAccent: "ring-indigo-500/40",
+    bgMuted: "bg-indigo-950/20",
+    btnPrimary: "bg-indigo-600 hover:bg-indigo-500 text-white font-bold",
+    cardGlow: "shadow-[0_0_24px_rgba(99,102,241,0.15)]",
+    chartFill: "#6366F1",
+    chartGradient: ["#6366F1", "#818CF8"],
+  },
+};
+
+export const getSectorTheme = (sector) => {
+  const key = (sector || "").toLowerCase().trim();
+  if (key === "bank" || key === "banking") return SECTOR_THEMES.banking;
+  if (key === "ecom" || key === "ecommerce" || key === "retail") return SECTOR_THEMES.ecommerce;
+  if (key === "all" || key === "global") return SECTOR_THEMES.global;
+  return SECTOR_THEMES.telecom;
+};
