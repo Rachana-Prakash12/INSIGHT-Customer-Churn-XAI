@@ -1,15 +1,5 @@
 import React, { useState } from "react";
-import {
-  TrendingUp,
-  TrendingDown,
-  Info,
-  HelpCircle,
-  Layers,
-  ArrowRight,
-  Sliders,
-  CheckCircle2,
-  Sparkles,
-} from "lucide-react";
+import { Sparkles } from "lucide-react";
 import { normalizeCustomer } from "../../utils/normalizeCustomer";
 
 /**
@@ -24,7 +14,7 @@ import { normalizeCustomer } from "../../utils/normalizeCustomer";
  * - Interactive mode toggle: "Relative Deltas" vs "Cumulative Progression"
  */
 export default function ShapWaterfallPlot({ customer: rawCustomer }) {
-  const [viewMode, setViewMode] = useState("cumulative"); // 'cumulative' | 'relative'
+  const [mode, setMode] = useState("cumulative"); // 'cumulative' | 'relative'
   const [hoveredFeature, setHoveredFeature] = useState(null);
 
   const customer = normalizeCustomer(rawCustomer);
@@ -74,43 +64,35 @@ export default function ShapWaterfallPlot({ customer: rawCustomer }) {
   );
 
   return (
-    <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-5 space-y-5">
-      {/* Header & Mode Switch */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-800">
+    <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-5 space-y-4">
+      {/* Clean Waterfall Header & Mode Toggle */}
+      <div className="flex items-center justify-between mb-4">
         <div>
-          <div className="flex items-center gap-2">
-            <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 font-bold uppercase tracking-wider">
-              TreeSHAP Additive Attribution
-            </span>
-            <span className="text-xs font-mono text-slate-400">
-              Local Feature Attribution
-            </span>
-          </div>
-          <h3 className="text-sm font-bold text-white tracking-tight mt-1">
+          <h3 className="text-base font-bold text-white tracking-wide">
             Explainable AI (XAI) Attribution Waterfall
           </h3>
         </div>
 
-        {/* View Toggle */}
-        <div className="flex items-center p-1 rounded-xl bg-slate-900 border border-slate-800 font-mono text-[11px]">
+        {/* Mode Toggle: Cumulative Progression vs Relative Deltas */}
+        <div className="inline-flex p-1 rounded-xl bg-slate-950 border border-slate-800">
           <button
             type="button"
-            onClick={() => setViewMode("cumulative")}
-            className={`px-3 py-1 rounded-lg transition-all cursor-pointer ${
-              viewMode === "cumulative"
-                ? "bg-purple-600 text-white font-bold shadow-sm"
-                : "text-slate-400 hover:text-white"
+            onClick={() => setMode("cumulative")}
+            className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
+              mode === "cumulative"
+                ? "bg-purple-600 text-white shadow-md"
+                : "text-slate-400 hover:text-slate-200"
             }`}
           >
             Cumulative Progression
           </button>
           <button
             type="button"
-            onClick={() => setViewMode("relative")}
-            className={`px-3 py-1 rounded-lg transition-all cursor-pointer ${
-              viewMode === "relative"
-                ? "bg-cyan-500 text-slate-950 font-bold shadow-sm"
-                : "text-slate-400 hover:text-white"
+            onClick={() => setMode("relative")}
+            className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
+              mode === "relative"
+                ? "bg-purple-600 text-white shadow-md"
+                : "text-slate-400 hover:text-slate-200"
             }`}
           >
             Relative Deltas
@@ -130,50 +112,6 @@ export default function ShapWaterfallPlot({ customer: rawCustomer }) {
           <span className="text-sm font-black text-white px-2 py-0.5 rounded bg-slate-800 border border-slate-700">
             {baseRisk.toFixed(1)}%
           </span>
-        </div>
-
-        {/* High-Contrast SVG Axis Ruler */}
-        <div className="px-1 pt-1">
-          <div className="flex items-center justify-between text-[10px] text-slate-400 font-mono pb-1">
-            <span>Risk Scale / Attribution Domain</span>
-            <span>{viewMode === "cumulative" ? "0% → 100% Cumulative" : `±${maxAbsDelta.toFixed(0)}% Relative Delta`}</span>
-          </div>
-          <svg viewBox="0 0 100 16" className="w-full h-4 select-none overflow-visible" preserveAspectRatio="none">
-            {/* Horizontal Axis Path */}
-            <line x1="0" y1="14" x2="100" y2="14" stroke="#334155" strokeWidth="1" strokeDasharray="3 3" />
-            {/* Ticks and Text Labels */}
-            {(viewMode === "cumulative" ? [0, 25, 50, 75, 100] : [0, 25, 50, 75, 100]).map((tick) => (
-              <g key={tick}>
-                <line
-                  x1={tick}
-                  y1="10"
-                  x2={tick}
-                  y2="14"
-                  stroke="#475569"
-                  strokeWidth="0.8"
-                />
-                <text
-                  x={tick === 0 ? 0.5 : tick === 100 ? 99.5 : tick}
-                  y="7"
-                  textAnchor={tick === 0 ? "start" : tick === 100 ? "end" : "middle"}
-                  fill="#94A3B8"
-                  fontSize="5.5"
-                  fontFamily="monospace"
-                  className="select-none"
-                >
-                  {viewMode === "cumulative"
-                    ? `${tick}%`
-                    : tick === 0
-                    ? `-${maxAbsDelta.toFixed(0)}%`
-                    : tick === 50
-                    ? "0%"
-                    : tick === 100
-                    ? `+${maxAbsDelta.toFixed(0)}%`
-                    : ""}
-                </text>
-              </g>
-            ))}
-          </svg>
         </div>
 
         {/* Dynamic Feature Step Bars */}
@@ -216,7 +154,7 @@ export default function ShapWaterfallPlot({ customer: rawCustomer }) {
                     </div>
 
                     <div className="flex items-center gap-3">
-                      {viewMode === "cumulative" && (
+                      {mode === "cumulative" && (
                         <span className="text-[11px] text-slate-400">
                           {step.startVal.toFixed(1)}% →{" "}
                           <strong className="text-white">{step.endVal.toFixed(1)}%</strong>
@@ -238,7 +176,7 @@ export default function ShapWaterfallPlot({ customer: rawCustomer }) {
 
                   {/* Horizontal Bar Graphic */}
                   <div className="h-2.5 w-full bg-slate-950 rounded-full overflow-hidden relative border border-slate-800/80">
-                    {viewMode === "cumulative" ? (
+                    {mode === "cumulative" ? (
                       <div
                         style={{
                           left: `${minPos}%`,
